@@ -1,0 +1,1 @@
+În acest director vor fi păstrate fișierele care descriu paginile afișate de aplicație. Câte un fișier pentru fiecare pagină afișată.

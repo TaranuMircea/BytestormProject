@@ -1,0 +1,1 @@
+În acest director vor fi adăugate fișiere conținând diverse funcții care trebuie să fie accesate din mai multe componente.

@@ -1,0 +1,2 @@
+În acest director vor fi incluse fișiere conținînd funcții care accesează serverul aplicației. 
+Este posibil însă să trebuiască accesat chiar și un serviciu extern (de exemplu Accu Weather) în cazul în care o decizie legată de funcționarea serei este legată de starea vremii.

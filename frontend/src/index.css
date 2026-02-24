@@ -1,0 +1,49 @@
+body {
+  margin: 0;
+  font-family: Roboto, sans-serif;
+  background-color: #f4f4f4;
+}
+
+.app-container {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+.content {
+  display: flex;
+  flex: 1;
+}
+
+.nav {
+  width: 20%;
+  padding: 1rem;
+  background-color: #e0e0e0;
+}
+
+.main {
+  width: 80%;
+  padding: 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.grid-row {
+  display: grid;
+  gap: 1rem;
+}
+
+.grid-row.first {
+  grid-template-columns: repeat(4, 1fr);
+}
+
+.grid-row.second {
+  grid-template-columns: repeat(3, 1fr);
+}
+
+.wrapper {
+  max-width: 1200px;
+  margin: 0 auto;
+  width: 100%;
+}
