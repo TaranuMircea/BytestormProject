@@ -29,7 +29,7 @@ _In-depth documentation & developer guide (hardware + Pico-side software)_
 **ByteStorm (Hardware):** This project is part of a complex IoT application for supervision and control of a smart greenhouse using a **Raspberry Pi Pico 2 W** as the heart of the system. The current version of the system monitors **soil moisture**, **temperature**, and **humidity**, and controls **pump** and **fan** (or test implementation of these actuators) automatically or via backend commands received from the mobile application through the server.
 The project combines **sensors, actuators, Wi-Fi communication, and backend synchronization** in a modular, asynchronous MicroPython framework.
 
-> The project demonstration video with application testing is avaible on the following link: [ByteStorm - Smart Greenhouse Automation](https://youtu.be/_iiDHFffXV8)
+> The project demonstration video with application testing is available on the following link: [ByteStorm - Smart Greenhouse Automation](https://youtu.be/_iiDHFffXV8)
 
 At its core, the system balances:
 - **Automatic environmental control** (pump/fan logic)
@@ -136,9 +136,9 @@ The system architecture is presented in the figure below. The figure is visual r
 ### 3.2. Folder Structure
 The software architecture ensures a structured and logical folder structure. The project is organized into modular folders for clarity and maintainability:
 - The `data_transfer/` folder handles networking, API communication, and Wi-Fi connectivity
-- The `helpers/` folder contains the script used for testing different features and the not-implemented-yet improvments like `logger.py`  
+- The `helpers/` folder contains the script used for testing different features and the not-implemented-yet improvements like `logger.py`  
 - The `lib/` folder contains external libraries (e.g., AM2320 for i2c sensor driver)
-- Core logic is in `main.py`, while hardware-specific modules (`actuator_control.py`, `actuator_control_display.py` - use `helpers/test_display.py` for simulation withouth 7 segment displays, `read_sensors.py` - for test, `read_sensors_real.py` - with real sensors, `status_led.py`, `config.py` - configuration of the system like thresholds) manage the sensors, actuators, and LEDs separately.
+- Core logic is in `main.py`, while hardware-specific modules (`actuator_control.py`, `actuator_control_display.py` - use `helpers/test_display.py` for simulation without 7 segment displays, `read_sensors.py` - for test, `read_sensors_real.py` - with real sensors, `status_led.py`, `config.py` - configuration of the system like thresholds) manage the sensors, actuators, and LEDs separately.
 This separation keeps networking, sensor handling, and hardware control decoupled, making the system easier to extend and debug. Folder structure presented below.
 #### Folder Structure
 ```
@@ -171,7 +171,7 @@ smart-greenhouse-pico/
     - GET → Fetches actuator commands `{pump, fan}`.
     - Minimal RAM footprint, with fallback raw response parsing for debugging.
     - Key function: `api_post_manual(payload)`, `api_get_manual()`
-    - Exapmle flow (GET):
+    - Example flow (GET):
         ```
         addr = socket.getaddrinfo(host, 443)[0][-1]
         s = socket.socket()
@@ -266,7 +266,7 @@ Implements **real sensor readings** with:
 Contains data for **system initialization**:
 - **Sensor intervals**:
   - `SEND_INTERVAL` - seconds between sensor uploads
-  - `CHANGE_THRESHOLD` - change derection threshold
+  - `CHANGE_THRESHOLD` - change detection threshold
   - `COMMAND_POLL_INTERVAL` - seconds between command checks
   - `GC_INTERVAL` - seconds between forced garbage collections
   - `WIFI_CHECK_INTERVAL` - seconds between WiFi checks
@@ -401,7 +401,7 @@ Contains data for **system initialization**:
 
 ## 8. Appendix: Useful Code Snippets & Examples
 ### 8.1. Auto Control Logic
-### `auto_contorl()`
+### `auto_control()`
 This function decides **when to turn ON/OFF pump or fan automatically** based on sensor values, unless a manual override is active.
 ```
 def auto_control(temp, soil):
@@ -637,7 +637,7 @@ payload = {
 }
 ```
 **Key points**:
-- Uses usocket + ussl for secure communiciation with API.
+- Uses usocket + ussl for secure communication with API.
 - Minimal HTTP request is hand-crafted.
 - Read response in chunks to handle large responses.
 - Status check
