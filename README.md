@@ -2,9 +2,9 @@
 
 This repository contains the complete source code for ByteStorm, an IoT-based Smart Greenhouse solution developed as a simulated IT startup project. The system integrates hardware sensors, cloud infrastructure, and a mobile application to allow farmers to monitor and control their crops remotely.
 
-* **Role:** Frontend Team Lead & Full Stack Integrator
+* **Role:** Frontend Dev, DEVOPS
 
-* **Focus:** Mobile Application Development, System Architecture, & Local Environment Simulation
+* **Focus:** Mobile Application Development, Distributing the app with Google Playstore
 
 ---
 
@@ -26,15 +26,15 @@ The mobile application acts as the control center for the greenhouse, offering:
 
 ## 🛠️ Technologies Used
 
-### Frontend (My Primary Focus)
+### Frontend 
 * **React Native (Expo):** Cross-platform mobile development.
 * **Firebase Auth:** Secure user authentication and persistent sessions.
 * **Axios:** Optimized API client with interceptors for error handling and security headers.
 * **Victory Native:** Complex, interactive data visualization.
 * **React Navigation:** Seamless stack and tab-based routing.
 
-### Backend & Infrastructure (Integration Work)
-* **Node.js & Express:** RESTful API (Modified for local testing).
+### Backend & Infrastructure 
+* **Node.js & Express:** RESTful API 
 * **MySQL:** Relational database for sensor history and user data.
 * **XAMPP:** Local database management for the demo environment.
 * **IoT Integration:** Logic to handle data flow from Raspberry Pi Pico W devices.
@@ -67,7 +67,7 @@ While the production version runs on a Linux Cloud VPS (see `cloud/` folder), I 
 
 ## 📂 Project Structure
 
-This monorepo contains the work of all 5 departments. My contributions are primarily in `frontend/` and the adaptation logic in `backend/`.
+This monorepo contains the work of all 5 departments. My contributions are primarily in `frontend/`
 
 ```text
 ByteStorm-Project/
@@ -215,13 +215,6 @@ npx expo start
 
 ---
 
-## 📄 Documentation Links
-
-* **[Frontend Documentation](./frontend/README.md):** (This file) Overview of the mobile app architecture and features.
-* **[Backend Documentation](./backend/README.md):** API endpoints, database schema, and security protocols.
-* **[Hardware Documentation](./hardware/README_hardware.md):** Raspberry Pi Pico W implementation and wiring.
-* **[Cloud Infrastructure](./cloud/README_cloud.md):** VPS configuration, Nginx setup, and SSL.
-* **[Project Planning](./project_planning/README_project_planning.md):** Business plan, MVP features, and timeline.
 
 ---
 
